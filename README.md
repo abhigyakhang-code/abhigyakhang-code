@@ -1,5 +1,25 @@
 # 💫 About Me:
-A motivated Computer Engineering student seeking an OJT internship in an IT Officer . Eager to apply<br>logical problem-solving, learn enterprise workflows quickly, and contribute effectively to team operations.
+# Hi there, I'm Abhigya Khang 👋
+
+### 👨‍💻 Computer Engineering Student | Tech Enthusiast
+
+I am a motivated Computer Engineering student eager to apply logical problem-solving, learn enterprise workflows quickly, and contribute effectively to team operations. I have a foundational background in software development and network fundamentals, combined with a strong passion for contemporary technology and multimedia creation.
+
+---
+
+### 🛠️ Core Skills
+* **Languages & Development:** C# Programming, Python Scripting, Logic Parameters
+* **Networking & Security:** Network Topologies, OSI/TCP-IP Models, IP Addressing, Network Security Basics
+* **Multimedia & Tools:** UI/UX Design, Video Editing (Alight Motion), Tech Documentation
+
+---
+
+### 🚀 Interests & Activities
+* Exploring modern software tools and contemporary technologies.
+* Participating in collaborative tech events and practical coding workshops.
+* Producing and managing digital multimedia layouts.
+
+📫 **How to reach me:** abhigyakhanga365@gmail.com
 
 
 ## 🌐 Socials:
